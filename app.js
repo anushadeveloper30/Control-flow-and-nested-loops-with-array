@@ -1,19 +1,19 @@
 // Control Flow
 
-let cleanestCity = ['Islamabad', 'Karachi','Lahore','Peshawar','Quetta']; 
-let cityName = prompt('Enter your City Name').toLowerCase();
+let cleanestCity = ["Lahore", "Islamabad", "Quetta", "Peshawar", "Faisalabad"];
+let cityName = prompt("Enter your city name");
 let flag = false;
 
-for (let i = 0; i < cleanestCity.length; i++){ 
-    if (cityName === cleanestCity[i].toLowerCase()){
-        flag = true; 
-        alert('Its one of the cleanest city of Pakistan');
-        break; 
-    }
+for (let i = 0; i < cleanestCity.length; i++) {
+  if (cityName === cleanestCity[i]) {
+    flag = true;
+    alert("It's one of the cleanest cities of Pakistan");
+    break;
+  }
 }
 
-if (!flag){
-    alert('Its not in the list');
+if (!flag) {  
+  alert("It's not in the list");
 }
 
 // Nested Loops with Arrays
